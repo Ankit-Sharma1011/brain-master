@@ -1,0 +1,27 @@
+{
+    "name": "brain",
+    "description": "",
+    "version": "1.0.1",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/lowlighter/brain"
+    },
+    "author": "lowlight(er)",
+    "license": "MIT",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "dependencies": {
+        "express": "^4.16.2",
+        "node-sumo": "git+https://github.com/forgeByAcision/node-sumo.git",
+        "node-wifi": "^2.0.4",
+        "ws": "^4.0.0"
+    },
+    "config": {
+        "hardware": [
+            "INSIGHT-5A688E2E",
+            "INSIGHT-5A688E44",
+            "INSIGHT-5A688F22"
+        ]
+    }
+}

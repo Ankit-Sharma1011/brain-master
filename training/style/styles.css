@@ -1,0 +1,211 @@
+body{
+  background-image: url(./bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  width: 100vw;
+}
+
+.container{
+  padding-top:55px;
+}
+
+@keyframes moveright {
+  0% { left:0px; }
+  100% { left: 105vw; }
+}
+
+
+@keyframes moveleft {
+  0% { right:0px; }
+  100% { right: 105vw; }
+}
+
+@keyframes movepull {
+  0% { transform: scale(1) translateY(0); }
+  100% { transform: scale(2) translateY(-27%); }
+}
+
+
+@keyframes movepush {
+  0% { transform: scale(2) translateY(-27%);}
+  100% { transform: scale(1) translateY(0); }
+}
+
+.ball{
+  position: fixed;
+  bottom: 0;
+  right: 50vw;
+  width: 150px;
+  height: 150px;
+  background-image: url("/miscelleanous/ball.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.right{
+  animation-duration: 12s;
+  animation-name: moveright;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.left{
+  animation-duration: 12s;
+  animation-name: moveleft;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.pull{
+  animation-duration: 12s;
+  animation-name: movepull;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.push{
+  animation-duration: 12s;
+  animation-name: movepush;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+.training-table{
+  text-align: center;
+  background-color:rgba(0,0,0,0.06);
+  border-radius: 7px;
+  padding-bottom: 5px;
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.05), 0 6px 20px 0 rgba(0, 0, 0, 0.1);
+  border-color:5px;
+  border: 1px #EEEEEE solid;
+}
+
+.resultat{
+  text-align: center;
+  font-size: 30px;
+  color:#666666;
+}
+
+
+thead{
+  background-color: #5AC0D0;
+  color:#FFFFFF;
+  text-align: center;
+
+}
+.spacer-vertical{
+  margin-top:30px;
+  margin-bottom:30px;
+}
+.title-container{
+  text-align: center;
+}
+
+.spacer{
+  margin-right: 5px;
+  margin-left: 5px;
+}
+.title{
+  font-size:50px;
+  color:#666666;
+}
+
+.logo{
+  display: inline-block;
+  background-image: url("/miscelleanous/training2.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 50px;
+  width: 50px;
+}
+.homeButton{
+  position: fixed;
+  left: 10px;
+  top: 0;
+  margin-bottom: 10px;
+  margin-top: 10px;
+}
+
+.content {
+  position: fixed;
+  top:0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+  background-image: url(./bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.input {
+  position: relative;
+  border-radius: 5px;
+  overflow: hidden;
+  font-size: 0;
+}
+
+.input .placeholder {
+  width: 600px;
+  height: 400px;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.input *:not(:first-child) {
+  position: absolute;
+  top: 0;
+  margin-left: auto;
+  margin-right: auto;
+  left: 0;
+  right: 0;
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  margin: 12px;
+}
+
+button {
+  min-width: 160px;
+  display: inline-block;
+  font-weight: 400;
+  line-height: 1.25;
+  text-align: center;
+  white-space: nowrap;
+  vertical-align: middle;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  border: 1px solid transparent;
+  padding: .5rem 1rem;
+  font-size: 1rem;
+  border-radius: .25rem;
+  -webkit-transition: all .2s ease-in-out;
+  -o-transition: all .2s ease-in-out;
+  transition: all .2s ease-in-out;
+  color: #fff;
+  background-color: #5bc0de;
+  border-color: #5bc0de;
+  cursor: pointer;
+}
+a:active {
+    color: #FFFFFF;
+}
+
+button[disabled] {
+  opacity: 0.1;
+}
+
+@media screen and (min-width: 940px) {
+  .content {
+    flex-direction: row;
+  }
+}

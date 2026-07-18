@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Prediction</title>
+		<link rel="stylesheet" type="text/css" href="style/style.css">
+		<script type="text/javascript" src="js/p5.min.js"></script>
+		<script type="text/javascript" src="js/keras.min.js"></script>
+	</head>
+	<body>
+    <a href="/"><button class="homeButton" type="button" name="button">Home</button></a>
+		<script type="text/javascript" src="js/sketch.js"></script>
+		<script type="text/javascript" src="js/prediction.js"></script>
+		<div class="a-modal-wrapper">
+      <div class="a-modal">
+        <h1>Modèle de Prédiction</h1>
+        <p>
+          Cette application a pour but de visualiser les sorties d'un modèle de prédiction généré par un réseau de neurones spécifique : un auto-encoder.
+        </p>
+        <p>
+          Le modèle de prédiction reçoit les 25 canaux d'entrée du casque connecté. Par son modèle de réseau de neurones, il ressort ces données traitées par 5 neurones de sortie, chacun représentés par une couleur différente.
+        </p>
+        <p>
+          La représentation actuelle affiche les neurones de sortie au cours du temps, selon un ordre décroissant de poids sur les résultats.
+        </p>
+        <h2>Légende</h2>
+        <p><span class="red">wii</span>  Neurone #1 : <i>En cours de compréhension</i></p>
+        <p><span class="orange">wii</span>  Neurone #2 : <i>En cours de compréhension</i></p>
+        <p><span class="yellow">wii</span>  Neurone #3 : <i>En cours de compréhension</i></p>
+        <p><span class="green">wii</span>  Neurone #4 : <i>En cours de compréhension</i></p>
+        <p><span class="blue">wii</span>  Neurone #5 : <i>En cours de compréhension</i></p>
+      </div>
+      <style media="screen">
+        .a-modal-wrapper { font-family: 'Open Sans', sans-serif; color: black;
+          position: fixed; top: 0; left: 0; z-index: 9999;
+          width: 100vw; height: 100vh;
+          background-color: rgba(0,0,0,0.7);
+          display: none; align-items: center; justify-content: center;
+        }
+        .a-modal-wrapper .a-modal {
+          background: white; box-shadow: 0 5px 15px rgba(0,0,0,.5);
+          max-width: 60vw; padding: 16px; border-radius: 10px;
+          max-height: 80vh; overflow: auto;
+        }
+        .a-icon { position: fixed; top: 4px; right: 4px; cursor: pointer; }
+        .a-icon:hover { filter: brightness(1.5);}
+      </style>
+      <script type="text/javascript">
+        const img = document.createElement("img") ; img.src = "/miscelleanous/help.png" ; img.className += "a-icon"
+        img.onclick = () => { document.querySelector(".a-modal-wrapper").style.display = "flex" ; img.src = "/miscelleanous/help2.png" }
+        document.querySelector(".a-modal-wrapper").onclick = () => { document.querySelector(".a-modal-wrapper").style.display = "none" ; img.src = "/miscelleanous/help.png" }
+        document.body.appendChild(img)
+      </script>
+    </div>
+
+	</body>
+</html>
